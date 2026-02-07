@@ -2,6 +2,8 @@
  * @format
  */
 
+console.log('Index.js execution started');
+import 'react-native-gesture-handler';
 import {Alert, AppRegistry, PermissionsAndroid, Platform} from 'react-native';
 import App from './App';
 import {name as appName} from './app.json';

@@ -83,7 +83,8 @@ android {
         versionCode 34
         versionName "2.9"
 
-
+        buildConfigField "boolean", "IS_NEW_ARCHITECTURE_ENABLED", "false"
+        buildConfigField "boolean", "IS_HERMES_ENABLED", "false"
 
         externalNativeBuild {
             cmake {

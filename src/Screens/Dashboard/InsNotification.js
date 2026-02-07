@@ -113,20 +113,15 @@ const InsNotification = ({navigation, route}) => {
           [messageId]: true,
         }));
 
+        const notificationItem = notifications.find(item => item.message_id === messageId);
         navigation.navigate('InsMessage', {
-          msg: notifications.find(item => item.message_id === messageId)
-            .message,
-          date: notifications.date,
-          classname: notifications.classname,
-          location: notifications.location,
-          time: notifications.time,
-          sender_name: notifications.sender_name,
+          msg: notificationItem.message,
+          date: notificationItem.date,
+          classname: notificationItem.classname,
+          location: notificationItem.location,
+          time: notificationItem.time,
+          sender_name: notificationItem.sender_name,
         });
-
-        // navigation.navigate('InsMessage', {
-        //   msg: notifications.find(item => item.message_id === messageId)
-        //     .message,
-        // });
 
         // console.log("HelloAnkit",result)
       })

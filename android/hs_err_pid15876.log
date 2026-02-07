@@ -1,0 +1,186 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 1044656 bytes for Chunk::new
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (arena.cpp:189), pid=15876, tid=15912
+#
+# JRE version: Java(TM) SE Runtime Environment (17.0.11+7) (build 17.0.11+7-LTS-207)
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (17.0.11+7-LTS-207, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -XX:MaxMetaspaceSize=512m --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED -Xmx2048m -Dfile.encoding=windows-1252 -Duser.country=US -Duser.language=en -Duser.variant org.gradle.launcher.daemon.bootstrap.GradleDaemon 8.0.1
+
+Host: Intel(R) Pentium(R) CPU G4400 @ 3.30GHz, 2 cores, 7G,  Windows 10 , 64 bit Build 19041 (10.0.19041.5915)
+Time: Fri Nov 21 10:41:17 2025 India Standard Time elapsed time: 190.330859 seconds (0d 0h 3m 10s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x00000256f42dfb10):  JavaThread "C2 CompilerThread0" daemon [_thread_in_native, id=15912, stack(0x000000b75b500000,0x000000b75b600000)]
+
+
+Current CompileTask:
+C2: 190330 11533       4       org.gradle.internal.component.external.model.DefaultConfigurationMetadata::getAttributes (5 bytes)
+
+Stack: [0x000000b75b500000,0x000000b75b600000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x679cca]
+V  [jvm.dll+0x7da13d]
+V  [jvm.dll+0x7dba83]
+V  [jvm.dll+0x7dc0f3]
+V  [jvm.dll+0x2449af]
+V  [jvm.dll+0xab83b]
+V  [jvm.dll+0xabe1c]
+V  [jvm.dll+0x36155f]
+V  [jvm.dll+0x32bd61]
+V  [jvm.dll+0x32b1fa]
+V  [jvm.dll+0x2161df]
+V  [jvm.dll+0x21560f]
+V  [jvm.dll+0x1a2040]
+V  [jvm.dll+0x225a2b]
+V  [jvm.dll+0x223bcb]
+V  [jvm.dll+0x7903ec]
+V  [jvm.dll+0x78a85a]
+V  [jvm.dll+0x678bb5]
+C  [ucrtbase.dll+0x21bb2]
+C  [KERNEL32.DLL+0x17374]
+C  [ntdll.dll+0x4cc91]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00000256fd9a7590, length=61, elements={
+0x00000256d4e1afc0, 0x00000256f42c45c0, 0x00000256f42c5350, 0x00000256f42d7dc0,
+0x00000256f42d8890, 0x00000256f42db170, 0x00000256f42dca50, 0x00000256f42dfb10,
+0x00000256f42e24e0, 0x00000256f434ffe0, 0x00000256f4525630, 0x00000256f4527b20,
+0x00000256fa23a670, 0x00000256f99f7980, 0x00000256fa6f32b0, 0x00000256f950b8a0,
+0x00000256f9509820, 0x00000256f9793800, 0x00000256f9917160, 0x00000256f9915300,
+0x00000256f9916740, 0x00000256f9915d20, 0x00000256f9917b80, 0x00000256f9917670,
+0x00000256f9918090, 0x00000256f99185a0, 0x00000256f9918ab0, 0x00000256f9916c50,
+0x00000256fb085a90, 0x00000256fb089c60, 0x00000256fb088310, 0x00000256fb0869c0,
+0x00000256fb085fa0, 0x00000256fb08c4e0, 0x00000256fb08a170, 0x00000256fb088d30,
+0x00000256fb086ed0, 0x00000256fb08bfd0, 0x00000256fb0878f0, 0x00000256fb087e00,
+0x00000256fb08bac0, 0x00000256fb0873e0, 0x00000256fb089240, 0x00000256fb08a680,
+0x00000256fb08ab90, 0x00000256fb088820, 0x00000256fb085070, 0x00000256fb08b0a0,
+0x00000256fb08c9f0, 0x00000256fb089750, 0x00000256fb085580, 0x00000256f9915810,
+0x00000256fbd74a90, 0x00000256fbd74070, 0x00000256fbd77d30, 0x00000256fbd79b90,
+0x00000256fbd763e0, 0x00000256fbd7afd0, 0x00000256fbd78750, 0x00000256fbd77310,
+0x00000256fbd7b9f0
+}
+
+Java Threads: ( => current thread )
+  0x00000256d4e1afc0 JavaThread "main" [_thread_blocked, id=15904, stack(0x000000b75a700000,0x000000b75a800000)]
+  0x00000256f42c45c0 JavaThread "Reference Handler" daemon [_thread_blocked, id=15760, stack(0x000000b75af00000,0x000000b75b000000)]
+  0x00000256f42c5350 JavaThread "Finalizer" daemon [_thread_blocked, id=15888, stack(0x000000b75b000000,0x000000b75b100000)]
+  0x00000256f42d7dc0 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=15908, stack(0x000000b75b100000,0x000000b75b200000)]
+  0x00000256f42d8890 JavaThread "Attach Listener" daemon [_thread_blocked, id=14756, stack(0x000000b75b200000,0x000000b75b300000)]
+  0x00000256f42db170 JavaThread "Service Thread" daemon [_thread_blocked, id=15980, stack(0x000000b75b300000,0x000000b75b400000)]
+  0x00000256f42dca50 JavaThread "Monitor Deflation Thread" daemon [_thread_blocked, id=15820, stack(0x000000b75b400000,0x000000b75b500000)]
+=>0x00000256f42dfb10 JavaThread "C2 CompilerThread0" daemon [_thread_in_native, id=15912, stack(0x000000b75b500000,0x000000b75b600000)]
+  0x00000256f42e24e0 JavaThread "C1 CompilerThread0" daemon [_thread_blocked, id=15956, stack(0x000000b75b600000,0x000000b75b700000)]
+  0x00000256f434ffe0 JavaThread "Sweeper thread" daemon [_thread_blocked, id=15252, stack(0x000000b75b700000,0x000000b75b800000)]
+  0x00000256f4525630 JavaThread "Common-Cleaner" daemon [_thread_blocked, id=15972, stack(0x000000b75b800000,0x000000b75b900000)]
+  0x00000256f4527b20 JavaThread "Notification Thread" daemon [_thread_blocked, id=10492, stack(0x000000b75b900000,0x000000b75ba00000)]
+  0x00000256fa23a670 JavaThread "Daemon health stats" [_thread_blocked, id=16184, stack(0x000000b75bc00000,0x000000b75bd00000)]
+  0x00000256f99f7980 JavaThread "Incoming local TCP Connector on port 53665" [_thread_in_native, id=1288, stack(0x000000b75bd00000,0x000000b75be00000)]
+  0x00000256fa6f32b0 JavaThread "Daemon periodic checks" [_thread_blocked, id=6772, stack(0x000000b75be00000,0x000000b75bf00000)]
+  0x00000256f950b8a0 JavaThread "Daemon" [_thread_blocked, id=15764, stack(0x000000b75bf00000,0x000000b75c000000)]
+  0x00000256f9509820 JavaThread "Handler for socket connection from /127.0.0.1:53665 to /127.0.0.1:53666" [_thread_in_native, id=15804, stack(0x000000b75c000000,0x000000b75c100000)]
+  0x00000256f9793800 JavaThread "Cancel handler" [_thread_blocked, id=15688, stack(0x000000b75c100000,0x000000b75c200000)]
+  0x00000256f9917160 JavaThread "Daemon worker" [_thread_in_native, id=1876, stack(0x000000b75c200000,0x000000b75c300000)]
+  0x00000256f9915300 JavaThread "Asynchronous log dispatcher for DefaultDaemonConnection: socket connection from /127.0.0.1:53665 to /127.0.0.1:53666" [_thread_blocked, id=15864, stack(0x000000b75c300000,0x000000b75c400000)]
+  0x00000256f9916740 JavaThread "Daemon client event forwarder" [_thread_blocked, id=15824, stack(0x000000b75c500000,0x000000b75c600000)]
+  0x00000256f9915d20 JavaThread "Cache worker for journal cache (C:\Users\Cnel\.gradle\caches\journal-1)" [_thread_blocked, id=5188, stack(0x000000b75c600000,0x000000b75c700000)]
+  0x00000256f9917b80 JavaThread "File lock request listener" [_thread_in_native, id=15108, stack(0x000000b75c700000,0x000000b75c800000)]
+  0x00000256f9917670 JavaThread "Cache worker for file hash cache (C:\Users\Cnel\.gradle\caches\8.0.1\fileHashes)" [_thread_blocked, id=788, stack(0x000000b75c800000,0x000000b75c900000)]
+  0x00000256f9918090 JavaThread "File watcher server" daemon [_thread_in_native, id=8144, stack(0x000000b75c900000,0x000000b75ca00000)]
+  0x00000256f99185a0 JavaThread "File watcher consumer" daemon [_thread_blocked, id=14444, stack(0x000000b75ca00000,0x000000b75cb00000)]
+  0x00000256f9918ab0 JavaThread "Cache worker for checksums cache (C:\Ankit G9\G9 Bhangra 06 Oct 2025\G9 Bhangra Andriod\android\.gradle\8.0.1\checksums)" [_thread_blocked, id=16200, stack(0x000000b75cb00000,0x000000b75cc00000)]
+  0x00000256f9916c50 JavaThread "Cache worker for cache directory md-rule (C:\Users\Cnel\.gradle\caches\8.0.1\md-rule)" [_thread_blocked, id=2588, stack(0x000000b75cc00000,0x000000b75cd00000)]
+  0x00000256fb085a90 JavaThread "Cache worker for file content cache (C:\Users\Cnel\.gradle\caches\8.0.1\fileContent)" [_thread_blocked, id=14344, stack(0x000000b75cd00000,0x000000b75ce00000)]
+  0x00000256fb089c60 JavaThread "Cache worker for file hash cache (C:\Ankit G9\G9 Bhangra 06 Oct 2025\G9 Bhangra Andriod\android\.gradle\8.0.1\fileHashes)" [_thread_blocked, id=15032, stack(0x000000b75ce00000,0x000000b75cf00000)]
+  0x00000256fb088310 JavaThread "Cache worker for cache directory md-supplier (C:\Users\Cnel\.gradle\caches\8.0.1\md-supplier)" [_thread_blocked, id=12192, stack(0x000000b75d000000,0x000000b75d100000)]
+  0x00000256fb0869c0 JavaThread "Cache worker for execution history cache (C:\Users\Cnel\.gradle\caches\8.0.1\executionHistory)" [_thread_blocked, id=11664, stack(0x000000b75d100000,0x000000b75d200000)]
+  0x00000256fb085fa0 JavaThread "jar transforms" [_thread_blocked, id=16320, stack(0x000000b75d200000,0x000000b75d300000)]
+  0x00000256fb08c4e0 JavaThread "jar transforms Thread 2" [_thread_blocked, id=16332, stack(0x000000b75d300000,0x000000b75d400000)]
+  0x00000256fb08a170 JavaThread "Cache worker for kotlin-dsl (C:\Users\Cnel\.gradle\caches\8.0.1\kotlin-dsl)" [_thread_blocked, id=15432, stack(0x000000b75a600000,0x000000b75a700000)]
+  0x00000256fb088d30 JavaThread "Cache worker for dependencies-accessors (C:\Ankit G9\G9 Bhangra 06 Oct 2025\G9 Bhangra Andriod\android\.gradle\8.0.1\dependencies-accessors)" [_thread_blocked, id=15204, stack(0x000000b75a800000,0x000000b75a900000)]
+  0x00000256fb086ed0 JavaThread "Cache worker for Build Output Cleanup Cache (C:\Ankit G9\G9 Bhangra 06 Oct 2025\G9 Bhangra Andriod\node_modules\@react-native\gradle-plugin\.gradle\buildOutputCleanup)" [_thread_blocked, id=12076, stack(0x000000b75c400000,0x000000b75c500000)]
+  0x00000256fb08bfd0 JavaThread "Unconstrained build operations" [_thread_blocked, id=14284, stack(0x000000b75d600000,0x000000b75d700000)]
+  0x00000256fb0878f0 JavaThread "Unconstrained build operations Thread 2" [_thread_blocked, id=16144, stack(0x000000b75d700000,0x000000b75d800000)]
+  0x00000256fb087e00 JavaThread "Unconstrained build operations Thread 3" [_thread_blocked, id=16316, stack(0x000000b75d800000,0x000000b75d900000)]
+  0x00000256fb08bac0 JavaThread "Unconstrained build operations Thread 4" [_thread_blocked, id=16336, stack(0x000000b75d900000,0x000000b75da00000)]
+  0x00000256fb0873e0 JavaThread "Unconstrained build operations Thread 5" [_thread_blocked, id=11348, stack(0x000000b75da00000,0x000000b75db00000)]
+  0x00000256fb089240 JavaThread "Unconstrained build operations Thread 6" [_thread_blocked, id=16100, stack(0x000000b75db00000,0x000000b75dc00000)]
+  0x00000256fb08a680 JavaThread "Unconstrained build operations Thread 7" [_thread_blocked, id=16028, stack(0x000000b75dc00000,0x000000b75dd00000)]
+  0x00000256fb08ab90 JavaThread "Unconstrained build operations Thread 8" [_thread_blocked, id=15276, stack(0x000000b75dd00000,0x000000b75de00000)]
+  0x00000256fb088820 JavaThread "Unconstrained build operations Thread 9" [_thread_blocked, id=15660, stack(0x000000b75de00000,0x000000b75df00000)]
+  0x00000256fb085070 JavaThread "Unconstrained build operations Thread 10" [_thread_blocked, id=16060, stack(0x000000b75df00000,0x000000b75e000000)]
+  0x00000256fb08b0a0 JavaThread "Unconstrained build operations Thread 11" [_thread_blocked, id=16104, stack(0x000000b75e000000,0x000000b75e100000)]
+  0x00000256fb08c9f0 JavaThread "Unconstrained build operations Thread 12" [_thread_blocked, id=12868, stack(0x000000b75e100000,0x000000b75e200000)]
+  0x00000256fb089750 JavaThread "Unconstrained build operations Thread 13" [_thread_blocked, id=15612, stack(0x000000b75e200000,0x000000b75e300000)]
+  0x00000256fb085580 JavaThread "Unconstrained build operations Thread 14" [_thread_blocked, id=16044, stack(0x000000b75e300000,0x000000b75e400000)]
+  0x00000256f9915810 JavaThread "Unconstrained build operations Thread 15" [_thread_blocked, id=15112, stack(0x000000b75e400000,0x000000b75e500000)]
+  0x00000256fbd74a90 JavaThread "Unconstrained build operations Thread 16" [_thread_blocked, id=15788, stack(0x000000b75e500000,0x000000b75e600000)]
+  0x00000256fbd74070 JavaThread "Unconstrained build operations Thread 17" [_thread_blocked, id=16052, stack(0x000000b75e600000,0x000000b75e700000)]
+  0x00000256fbd77d30 JavaThread "Unconstrained build operations Thread 18" [_thread_blocked, id=15812, stack(0x000000b75e700000,0x000000b75e800000)]
+  0x00000256fbd79b90 JavaThread "Unconstrained build operations Thread 19" [_thread_blocked, id=16116, stack(0x000000b75e800000,0x000000b75e900000)]
+  0x00000256fbd763e0 JavaThread "Unconstrained build operations Thread 20" [_thread_blocked, id=16048, stack(0x000000b75e900000,0x000000b75ea00000)]
+  0x00000256fbd7afd0 JavaThread "Memory manager" [_thread_blocked, id=6116, stack(0x000000b75ea00000,0x000000b75eb00000)]
+  0x00000256fbd78750 JavaThread "Cache worker for Build Output Cleanup Cache (C:\Ankit G9\G9 Bhangra 06 Oct 2025\G9 Bhangra Andriod\android\.gradle\buildOutputCleanup)" [_thread_blocked, id=16296, stack(0x000000b75eb00000,0x000000b75ec00000)]
+  0x00000256fbd77310 JavaThread "Execution worker" [_thread_blocked, id=15632, stack(0x000000b75ed00000,0x000000b75ee00000)]
+  0x00000256fbd7b9f0 JavaThread "Cache worker for execution history cache (C:\Ankit G9\G9 Bhangra 06 Oct 2025\G9 Bhangra Andriod\node_modules\@react-native\gradle-plugin\.gradle\8.0.1\executionHistory)" [_thread_blocked, id=14752, stack(0x000000b75ee00000,0x000000b75ef00000)]
+
+Other Threads:
+  0x00000256f42bbbf0 VMThread "VM Thread" [stack: 0x000000b75ae00000,0x000000b75af00000] [id=14748]
+  0x00000256f4523300 WatcherThread [stack: 0x000000b75ba00000,0x000000b75bb00000] [id=14972]
+  0x00000256d6ee6f20 GCTaskThread "GC Thread#0" [stack: 0x000000b75a900000,0x000000b75aa00000] [id=15992]
+  0x00000256f461c180 GCTaskThread "GC Thread#1" [stack: 0x000000b75bb00000,0x000000b75bc00000] [id=16120]
+  0x00000256d6ef7d80 ConcurrentGCThread "G1 Main Marker" [stack: 0x000000b75aa00000,0x000000b75ab00000] [id=15728]
+  0x00000256d6ef86a0 ConcurrentGCThread "G1 Conc#0" [stack: 0x000000b75ab00000,0x000000b75ac00000] [id=16040]
+  0x00000256d6f53cf0 ConcurrentGCThread "G1 Refine#0" [stack: 0x000000b75ac00000,0x000000b75ad00000] [id=15960]
+  0x00000256f96414d0 ConcurrentGCThread "G1 Refine#1" [stack: 0x000000b75cf00000,0x000000b75d000000] [id=13516]
+  0x00000256d6f54630 ConcurrentGCThread "G1 Service" [stack: 0x000000b75ad00000,0x000000b75ae00000] [id=4804]
+
+Threads with active compile tasks:
+C2 CompilerThread0   190464 11533       4       org.gradle.internal.component.external.model.DefaultConfigurationMetadata::getAttributes (5 bytes)
+
+VM state: not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000080000000, size: 2048 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x0000025680000000-0x0000025680bd0000-0x0000025680bd0000), size 12386304, SharedBaseAddress: 0x0000025680000000, ArchiveRelocationMode: 1.
+Compressed class space mapped at: 0x0000025681000000-0x000002569b000000, reserved size: 436207616
+Narrow klass base: 0x0000025680000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
+
+GC Precious Log:
+Heap:
+ garbage-first heap   total 232448K, used 140152K [0x0000000080000000, 0x0000000100000000)
+  region size 1024K, 27 young (27648K), 12 survivors (12288K)
+ Metaspace       used 83574K, committed 84544K, reserved 557056K
+
+|   0|100%| O|  
+|   1|100%| O|  
+|   2|100%| O|  
+|   3)

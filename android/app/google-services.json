@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1080156280748",
+    "firebase_url": "https://g9-bhangra-academy-25e09-default-rtdb.firebaseio.com",
+    "project_id": "g9-bhangra-academy-25e09",
+    "storage_bucket": "g9-bhangra-academy-25e09.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1080156280748:android:b1d234a24af55726174c09",
+        "android_client_info": {
+          "package_name": "com.bbhangra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxDsqaV_SMvk_3YRMgQ7blBi9kvOC3qsw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

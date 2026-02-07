@@ -1,0 +1,36 @@
+// G9 bhangra academy
+
+vitger admin details :-
+https://www.sales.g9media.ca/
+user :- admin
+pass:- G9@2269784722
+
+
+ftp details :-
+host : 162.0.230.80
+username : g9media@sales.g9media.ca
+pass : 
+
+
+
+Student Login details :-
+
+User ID : cnelindia789@gmail.com
+Password: 4erk0k66 
+
+user id : ankitoffice121@gmail.com
+password : jxtv523t
+
+
+Instructor Login details :-
+
+user id : testInstructor
+password : admin@1234
+
+user id : test
+password : 12345678
+
+Admin Login Details :-
+ 
+email : admin
+password : G9@2269784722

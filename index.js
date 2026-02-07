@@ -10,6 +10,11 @@ import {name as appName} from './app.json';
 import messaging from '@react-native-firebase/messaging';
 import PushNotification from 'react-native-push-notification';
 
+// Polyfill for ViewPropTypes (required for older libraries)
+if (!global.ViewPropTypes) {
+  global.ViewPropTypes = require('deprecated-react-native-prop-types').ViewPropTypes;
+}
+
 // Request permission (iOS only)
 async function requestUserPermission() {
   const authorizationStatus = await messaging().requestPermission();
